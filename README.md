@@ -4,13 +4,17 @@
 
 
 
-🎓 Final Year B.Tech (CSE/IT)  
-💻 Software Engineer in the making — SDE | Data | Cloud  
+Final Year B.Tech (CSE/IT)  
+SDE • Data • Cloud • ML  
 
-- 🔭 Building real-world **Backend & Full-Stack systems**
-- 🌱 Learning **System Design, Cloud Infrastructure & Scalable Architectures**
-- 💬 Open to discussions on **DSA, Engineering, Startups & Career Growth**
-- 📫 Contact: **rishavrajcode0.9@gmail.com**
+Building scalable backend & full-stack systems  
+Learning System Design & Cloud Architecture  
+
+📫 rishavrajcode0.9@gmail.com  
+🔗 linkedin.com/in/rishavrajc09  
+🐙 github.com/rishav-raj9  
+📸 instagram.com/rishav.911  
+
 
 ---
 
