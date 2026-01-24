@@ -2,17 +2,15 @@
 
 <img align="center" src="https://github.com/saviomartin/saviomartin/blob/master/assets/about.png?raw=true"/>
 
-## 👋 Hey, I'm **Rishav Raj**
-🎓 Final Year B.Tech (CSE/IT) Student  
-💻 Aspiring **SDE | Data Analyst | Cloud Architect**  
-🚀 Focused on **Big Tech / Big 4 / High-Impact Systems**  
 
-- 🔭 I’m currently working on **Node.js & Full-Stack Projects**
-- 🌱 I’m currently learning **Backend, System Design & Cloud**
-- 💬 Ask me anything about **DSA, Frontend, Backend, or Career Growth**
-- 📫 How to reach me: **rishavrajcode0.9@gmail.com**
-- 😄 Portfolio: *(Add later if you want)*
-- ⚡ Fun fact: I solve **LeetCode & build projects daily**
+
+🎓 Final Year B.Tech (CSE/IT)  
+💻 Software Engineer in the making — SDE | Data | Cloud  
+
+- 🔭 Building real-world **Backend & Full-Stack systems**
+- 🌱 Learning **System Design, Cloud Infrastructure & Scalable Architectures**
+- 💬 Open to discussions on **DSA, Engineering, Startups & Career Growth**
+- 📫 Contact: **rishavrajcode0.9@gmail.com**
 
 ---
 
