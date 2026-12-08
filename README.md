@@ -1,77 +1,82 @@
-<img align="center" src="https://raw.githubusercontent.com/saviomartin/saviomartin/master/assets/banner.gif"/>
-
-<img align="center" src="https://github.com/saviomartin/saviomartin/blob/master/assets/about.png?raw=true"/>
-
-
-
-Final Year B.Tech (CSE/IT)  
-SDE • Data • Cloud • ML  
-
-Building scalable backend & full-stack systems  
-Learning System Design & Cloud Architecture  
-
-📫 rishavrajcode0.9@gmail.com  
-🔗 linkedin.com/in/rishavrajc09  
-🐙 github.com/rishav-raj9  
-📸 instagram.com/rishav.911  
-
-
----
-
-<img align="center" src="https://github.com/saviomartin/saviomartin/blob/master/assets/connect.png?raw=true"/>
-
-### 🌐 Connect With Me
-
-- <a href="https://www.linkedin.com/in/rishavrajc09"><img src="https://img.shields.io/badge/LinkedIn%20@RishavRaj-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
-- <a href="https://github.com/rishav-raj9"><img src="https://img.shields.io/badge/GitHub%20@rishav--raj9-000?style=for-the-badge&logo=github&logoColor=white"/></a>
-- <a href="mailto:rishavrajcode0.9@gmail.com"><img src="https://img.shields.io/badge/Email%20Me-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a>
-
----
-
-<img align="center" src="https://github.com/saviomartin/saviomartin/blob/master/assets/skills.png?raw=true">
-
-### 🧠 Skills & Tech Stack
-
-![HTML5](https://img.shields.io/badge/html%205-grey?style=for-the-badge&logo=html5&logoColor=white&labelColor=8E2DE2)
-![CSS3](https://img.shields.io/badge/css%203-grey?style=for-the-badge&logo=css3&logoColor=white&labelColor=8E2DE2)
-![JavaScript](https://img.shields.io/badge/JavaScript-grey?style=for-the-badge&logo=javascript&logoColor=white&labelColor=8E2DE2)
-![Node.js](https://img.shields.io/badge/Node.js-grey?style=for-the-badge&logo=node.js&logoColor=white&labelColor=8E2DE2)
-<br>
-![MongoDB](https://img.shields.io/badge/MongoDB-grey?style=for-the-badge&logo=mongodb&logoColor=white&labelColor=8E2DE2)
-![Firebase](https://img.shields.io/badge/Firebase-grey?style=for-the-badge&logo=firebase&logoColor=white&labelColor=8E2DE2)
-![Git](https://img.shields.io/badge/Git-grey?style=for-the-badge&logo=git&logoColor=white&labelColor=8E2DE2)
-![GitHub](https://img.shields.io/badge/GitHub-grey?style=for-the-badge&logo=github&logoColor=white&labelColor=8E2DE2)
-<br>
-![Python](https://img.shields.io/badge/Python-grey?style=for-the-badge&logo=python&logoColor=white&labelColor=8E2DE2)
-![C++](https://img.shields.io/badge/C++-grey?style=for-the-badge&logo=cplusplus&logoColor=white&labelColor=8E2DE2)
-![MySQL](https://img.shields.io/badge/MySQL-grey?style=for-the-badge&logo=mysql&logoColor=white&labelColor=8E2DE2)
-![Markdown](https://img.shields.io/badge/Markdown-grey?style=for-the-badge&logo=markdown&logoColor=white&labelColor=8E2DE2)
-
----
-
-<img align="center" src="https://github.com/saviomartin/saviomartin/blob/master/assets/git.png?raw=true"/>
-
-### 📊 GitHub Stats
-
-<img src="https://github-readme-stats.vercel.app/api?username=rishav-raj9&show_icons=true&theme=radical&title_color=8E2DE2&text_color=fff&icon_color=8E2DE2">
-
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=rishav-raj9&theme=radical&title_color=8E2DE2&text_color=fff">
-
----
-
-<img src="https://github.com/saviomartin/saviomartin/blob/master/assets/repo.png?raw=true">
-
-### 📌 Featured Projects
-
-![Repo 1](https://github-readme-stats.vercel.app/api/pin/?username=rishav-raj9&repo=YOUR_REPO_NAME&theme=radical)
-![Repo 2](https://github-readme-stats.vercel.app/api/pin/?username=rishav-raj9&repo=YOUR_REPO_NAME&theme=radical)
-
----
-
 <p align="center">
-<img src="https://visitor-badge.laobi.icu/badge?page_id=rishav-raj9" id="counter">
+  <img src="./assets/profile-banner.svg" alt="Rishav Raj — software, cloud, data, and machine learning" width="100%">
 </p>
 
-⭐️ Built with passion by **Rishav Raj**
+<p align="center">
+  <a href="#about-me">About</a> ·
+  <a href="#tech-stack">Tech stack</a> ·
+  <a href="#featured-projects">Projects</a> ·
+  <a href="#github-stats">Stats</a> ·
+  <a href="#lets-connect">Connect</a>
+</p>
 
+<p align="center">
+  <a href="https://www.linkedin.com/in/rishavrajc09"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white"></a>
+  <a href="mailto:rishavrajcode0.9@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-Say%20hello-E63946?style=flat-square&logo=gmail&logoColor=white"></a>
+  <a href="https://github.com/rishav-raj9"><img alt="GitHub" src="https://img.shields.io/badge/GitHub-Follow-172554?style=flat-square&logo=github&logoColor=white"></a>
+</p>
 
+## About Me
+
+Hey, I'm **Rishav Raj** — a final-year B.Tech student in **CSE/IT** who enjoys
+turning ideas into useful software. I'm interested in software engineering,
+full-stack development, data, cloud, and machine learning.
+
+I'm currently learning more about **system design** and **cloud architecture**
+while building projects that help me grow as an engineer.
+
+<details>
+  <summary><strong>What I'm focusing on</strong></summary>
+  <br>
+  <ul>
+    <li>Designing reliable backend and full-stack applications</li>
+    <li>Learning system design and cloud architecture</li>
+    <li>Exploring data and machine learning concepts</li>
+  </ul>
+</details>
+
+## Tech Stack
+
+**Languages and web**
+
+![Python](https://img.shields.io/badge/Python-172554?style=flat-square&logo=python&logoColor=38BDF8)
+![C++](https://img.shields.io/badge/C%2B%2B-172554?style=flat-square&logo=cplusplus&logoColor=38BDF8)
+![JavaScript](https://img.shields.io/badge/JavaScript-172554?style=flat-square&logo=javascript&logoColor=F7DF1E)
+![HTML5](https://img.shields.io/badge/HTML5-172554?style=flat-square&logo=html5&logoColor=E63946)
+![CSS3](https://img.shields.io/badge/CSS3-172554?style=flat-square&logo=css3&logoColor=38BDF8)
+![Markdown](https://img.shields.io/badge/Markdown-172554?style=flat-square&logo=markdown&logoColor=FFFFFF)
+
+**Tools and data**
+
+![Node.js](https://img.shields.io/badge/Node.js-172554?style=flat-square&logo=nodedotjs&logoColor=68A063)
+![MongoDB](https://img.shields.io/badge/MongoDB-172554?style=flat-square&logo=mongodb&logoColor=47A248)
+![Firebase](https://img.shields.io/badge/Firebase-172554?style=flat-square&logo=firebase&logoColor=FFCA28)
+![MySQL](https://img.shields.io/badge/MySQL-172554?style=flat-square&logo=mysql&logoColor=38BDF8)
+![Git](https://img.shields.io/badge/Git-172554?style=flat-square&logo=git&logoColor=E63946)
+![GitHub](https://img.shields.io/badge/GitHub-172554?style=flat-square&logo=github&logoColor=FFFFFF)
+
+## Featured Projects
+
+| Project | What it is |
+| --- | --- |
+| [Instagram Clone](https://github.com/rishav-raj9/instagram-clone) · [Live demo](https://rishav-raj9.github.io/instagram-clone/) | A responsive social-app demo with a feed, profiles, stories, and local interactions. |
+| [Mini ERP Portal](https://github.com/rishav-raj9/mini-erp-portal) | An ERP portal concept for organizing business workflows and company data. |
+| [Still Music Player](https://github.com/rishav-raj9/still-music-player) | A local-first music player for a personal listening library. |
+
+## GitHub Stats
+
+<p align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=rishav-raj9&show_icons=true&hide_border=true&bg_color=0B1020&title_color=E63946&text_color=DCEBFF&icon_color=38BDF8" alt="Rishav's GitHub stats">
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=rishav-raj9&layout=compact&hide_border=true&bg_color=0B1020&title_color=E63946&text_color=DCEBFF" alt="Most used languages">
+</p>
+
+## Let's Connect
+
+- **LinkedIn:** [linkedin.com/in/rishavrajc09](https://www.linkedin.com/in/rishavrajc09)
+- **Email:** [rishavrajcode0.9@gmail.com](mailto:rishavrajcode0.9@gmail.com)
+- **GitHub:** [@rishav-raj9](https://github.com/rishav-raj9)
+- **Instagram:** [@rishav.911](https://www.instagram.com/rishav.911/)
+
+<p align="center">
+  <sub>Building, learning, and shipping — one project at a time.</sub>
+</p>
