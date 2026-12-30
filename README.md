@@ -1,5 +1,7 @@
 # Rishav Raj
 
+**[View my live portfolio](https://rishav-portfolio-liard.vercel.app)**
+
 **Software Engineer | Full-Stack Developer | Python & Generative AI Enthusiast**
 
 ## Professional Profile
